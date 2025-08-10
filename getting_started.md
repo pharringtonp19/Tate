@@ -18,4 +18,4 @@ variables
    `pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/test/cu128`
    
 8) Install the Others
-     `pip install --upgrade accelerate transformers kernels`
+     `pip install --upgrade accelerate transformers kernels datasets peft`
